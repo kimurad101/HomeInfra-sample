@@ -28,7 +28,7 @@
 [移行見込み]<br>
 <img src="https://raw.githubusercontent.com/kimurad101/HomeInfra-sample/master/images/after_system_diagram_drawio.png" width="100%">
 
-※自宅のインターネット環境がV6プラス(MAP-E方式のIPv4 over IPv6)環境下にあり、指定されたポート以外(ウェルノウンポート)での外部通信ができない場合を想定しています。
+※自宅のインターネット環境がV6プラス(MAP-E方式のIPv4 over IPv6)環境下にあり、指定されたポート以外(ウェルノウンポート以外)での外部通信ができない場合を想定しています。
 
 ※コストの都合で現時点ではK3S(Kubernetes)ではマルチノード(シングルマスター)構成で構築し、自宅内DNS、DHCP、DBサーバー(サービス)のみアクティブスタンバイ構成で構築。将来的にはK3S(Kubernetes)をHA構成で構築しつつ、可能な限り各種サーバー(サービス)の可用性を向上させる見込みです。<br>
 
