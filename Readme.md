@@ -22,7 +22,7 @@
 [移行見込み]<br>
 <img src="https://raw.githubusercontent.com/kimurad101/HomeInfra-sample/master/images/after_network_diagram_drawio.png" width="70%">
 
-## 「ホスト構成」
+## 「システム構成」
 [移行前]<br>
 <img src="https://raw.githubusercontent.com/kimurad101/HomeInfra-sample/master/images/before_system_diagram_drawio.png" width="85%">
 
