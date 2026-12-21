@@ -1,6 +1,5 @@
 ## 「はじめに」
 本リポジトリは就職活動のポートフォリオ用として現行の自宅インフラ環境を構成する際に使用しているサンプルファイルを構成するものです。<br>
-(技術スタック:Linux[Debian],Kubernetes[K3S],Docker,MariaDB & MaxScale,ISC Kea DHCP,CoreDNS)<br>
 <br>
 
 ## 「概要」
@@ -49,7 +48,7 @@
 | 同上 | ワーカー | 192.168.0.8 | Kea DHCP (DHCPサーバー(アクティブ)) |
 | 同上 | ワーカー | 192.168.0.10(仮想IP) | MetalLB & Nginx(外部向けWebサーバー)(予定) |
 | 同上 | ワーカー | 192.168.0.11(仮想IP) | MetalLB & CoreDNS (自宅内DNSサーバー(プライマリ)) |
-| 同上 | ワーカー | 192.168.0.13(仮想IP) | MariaDB & MaxScale (DBサーバー(プライマリ)) |
+| 同上 | ワーカー | 192.168.0.13(仮想IP) | MetalLB & MariaDB & MaxScale (DBサーバー(プライマリ)) |
 | 同上 | ワーカー | 192.168.0.14(仮想IP) | MetalLB & traefik & FastAPI (自宅IoT APIサーバー) (予定)|
 | 同上 | ワーカー | 192.168.0.14(仮想IP) | MetalLB & traefik & FastAPI (LINE API プロキシサーバー) (予定)|
 | 同上 | ワーカー | 192.168.0.15(仮想IP) | MetalLB & go2rtc (防犯カメラ配信サーバー) (予定)|
